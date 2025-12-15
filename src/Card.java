@@ -4,12 +4,12 @@ public class Card {
 
     // (1A) Uno Card Fields
     private String color;
-    private String value;
+
 
     // (1B) Uno Card Constructor
-    public Card(String color, String value) {
+    public Card(String color) {
         this.color = color;
-        this.value = value;
+
     }
 
     // Get the color of the Card
@@ -18,9 +18,8 @@ public class Card {
     }
 
     // (1C) Get the value of the Card
-    public String getValue() {
-        return value;
-    }
+
+
 
     // Set the color of the Card
     public void setColor(String newColor) {
@@ -28,13 +27,12 @@ public class Card {
     }
 
     // (1D) Set the value of the Card
-    public void setValue(String newValue) {
-        this.value = newValue;
-    }
+
+
     
     // (1E) Print out Card fields
     public String toString() {
-        return color + " " + value;
+        return color;
     }
 
 
